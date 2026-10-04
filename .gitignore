@@ -11,6 +11,7 @@ sklearn_old
 *.so
 
 sklearn_old/
+.venv-gpu/
 
 # Distribution / packaging
 .Python
