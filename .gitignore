@@ -12,6 +12,7 @@ sklearn_old
 
 sklearn_old/
 .venv-gpu/
+.venv-gpu-tf/
 
 # Distribution / packaging
 .Python
